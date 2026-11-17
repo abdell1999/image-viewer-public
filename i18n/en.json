@@ -1,5 +1,5 @@
 {
-  "app.title": "abr-image-viewer",
+  "app.title": "ABR Viewer",
   "file.open": "Open file",
   "folder.open": "Open folder",
   "file.closeAll": "Close All",
@@ -30,6 +30,8 @@
   "gallery.show": "Show Gallery",
   "gallery.hide": "Hide Gallery",
   "gallery.empty": "No images in gallery",
+  "gallery.thumbnailError": "Couldn't load thumbnail",
+  "gallery.scanning": "Loading… {count} images",
   "viewer.emptyState": "No image selected",
   "metadata.toggle": "Toggle Metadata Info",
   "viewer.dropImage": "Drop image here",
