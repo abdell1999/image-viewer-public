@@ -7,6 +7,7 @@
   "file.deleteFromDisk": "Delete from disk",
   "file.confirmDeleteFromDiskTrash": "The image will be moved to the system trash.",
   "file.confirmDeleteFromDiskPermanent": "The image will be permanently deleted. The browser has no trash.",
+  "file.openUnsupported": "There is no image here that can be opened",
   "file.deleteFailed": "Could not delete the image from disk",
   "viewer.zoomIn": "Zoom In",
   "viewer.zoomOut": "Zoom Out",

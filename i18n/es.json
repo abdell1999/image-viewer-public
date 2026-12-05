@@ -7,6 +7,7 @@
   "file.deleteFromDisk": "Eliminar del disco",
   "file.confirmDeleteFromDiskTrash": "Se moverá la imagen a la papelera del sistema.",
   "file.confirmDeleteFromDiskPermanent": "Se eliminará la imagen permanentemente. El navegador no tiene papelera.",
+  "file.openUnsupported": "No hay ninguna imagen que se pueda abrir aquí",
   "file.deleteFailed": "No se pudo eliminar la imagen del disco",
   "viewer.zoomIn": "Ampliar",
   "viewer.zoomOut": "Reducir",

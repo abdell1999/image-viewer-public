@@ -7,6 +7,7 @@
   "file.deleteFromDisk": "从磁盘删除",
   "file.confirmDeleteFromDiskTrash": "图片将被移到系统回收站。",
   "file.confirmDeleteFromDiskPermanent": "图片将被永久删除。浏览器没有回收站。",
+  "file.openUnsupported": "这里没有可以打开的图片",
   "file.deleteFailed": "无法从磁盘删除图片",
   "viewer.zoomIn": "放大",
   "viewer.zoomOut": "缩小",
