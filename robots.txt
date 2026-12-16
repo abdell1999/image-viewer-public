@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://imageviewer.abdell.dev/sitemap.xml
