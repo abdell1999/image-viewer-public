@@ -1,0 +1,1 @@
+throw Error(`Could not resolve "@tauri-apps/plugin-opener" imported by "tauri-update-flow". Is it installed?`);
