@@ -1,5 +1,7 @@
 {
   "app.title": "ABR Viewer",
+  "seo.title": "Free image viewer, no uploads · ABR Viewer",
+  "seo.description": "Free image viewer for the browser, Windows and Linux: mosaic with per-image zoom, gallery, favourites and EXIF data. No sign-up, and nothing is uploaded.",
   "file.open": "Open file",
   "folder.open": "Open folder",
   "file.closeAll": "Close All",

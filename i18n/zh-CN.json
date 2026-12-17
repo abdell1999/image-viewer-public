@@ -1,5 +1,7 @@
 {
   "app.title": "ABR Viewer",
+  "seo.title": "免费图片查看器，无需上传 · ABR Viewer",
+  "seo.description": "免费图片查看器，支持浏览器、Windows 和 Linux：可逐图缩放的马赛克视图、图库、收藏和 EXIF 元数据。无需注册，照片不会上传。",
   "file.open": "打开文件",
   "folder.open": "打开文件夹",
   "file.closeAll": "全部关闭",

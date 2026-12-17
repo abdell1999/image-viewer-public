@@ -1,5 +1,7 @@
 {
   "app.title": "ABR Viewer",
+  "seo.title": "Visor de imágenes gratis, sin subir archivos · ABR Viewer",
+  "seo.description": "Visor de imágenes gratis para el navegador, Windows y Linux: mosaico con zoom por imagen, galería, favoritos y EXIF. Sin registro y sin subir tus fotos.",
   "file.open": "Abrir archivo",
   "folder.open": "Abrir carpeta",
   "file.closeAll": "Cerrar todas",
