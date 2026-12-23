@@ -184,5 +184,16 @@
   "settings.checkUpdatesOnStartup": "Buscar actualizaciones al iniciar",
   "settings.upToDate": "Tienes la última versión.",
   "settings.updateCheckFailed": "No se pudo comprobar: {message}",
-  "settings.updatePending": "La versión {version} está descargada y se instalará al cerrar la app."
+  "settings.updatePending": "La versión {version} está descargada y se instalará al cerrar la app.",
+  "moreTools.title": "Más herramientas",
+  "moreTools.howItIsBuilt": "Cómo está hecho",
+  "intro.title": "Visor de imágenes online para ver varias fotos a la vez",
+  "intro.body": "ABR Viewer es un visor de imágenes que funciona en el navegador y como app de escritorio para Windows y Linux. Lo principal es el mosaico. Pones varias imágenes en pantalla a la vez y cada una conserva su zoom, su desplazamiento y su giro, aunque también puedes sincronizarlas todas. Abre imágenes sueltas o una carpeta entera.",
+  "intro.item1": "Ver varias imágenes en mosaico, con ocho diseños de serie (de 1x2 a 4x4) o con diseños propios de celdas que se mueven y redimensionan.",
+  "intro.item2": "Cambiar con las flechas solo la imagen de una celda, o avanzar el mosaico entero.",
+  "intro.item3": "Lanzar la autoreproducción por páginas o solo en una celda, con el intervalo que quieras y en orden aleatorio si lo activas.",
+  "intro.item4": "Buscar por nombre en la galería, marcar favoritos y ver el formato, las dimensiones y los metadatos EXIF, con aviso si la foto lleva GPS.",
+  "intro.item5": "Hacer zoom hacia el cursor, girar, voltear y pasar a pantalla completa.",
+  "intro.privacy": "No sube nada a ningún sitio. Las imágenes se abren desde tu equipo, y con el modo incógnito tampoco se guardan la sesión ni las miniaturas.",
+  "intro.desktop": "La app de escritorio está hecha con Tauri y su instalador de Windows ocupa 3,5 MB. Se actualiza sola. La interfaz está en español, inglés y chino, con tema claro u oscuro y atajos de teclado que puedes cambiar."
 }

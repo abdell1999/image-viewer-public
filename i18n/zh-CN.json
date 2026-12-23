@@ -184,5 +184,16 @@
   "settings.checkUpdatesOnStartup": "启动时检查更新",
   "settings.upToDate": "已是最新版本。",
   "settings.updateCheckFailed": "无法检查：{message}",
-  "settings.updatePending": "版本 {version} 已下载，将在关闭应用时安装。"
+  "settings.updatePending": "版本 {version} 已下载，将在关闭应用时安装。",
+  "moreTools.title": "更多工具",
+  "moreTools.howItIsBuilt": "它是如何构建的",
+  "intro.title": "在线图片查看器：同时查看多张照片",
+  "intro.body": "ABR Viewer 是一款图片查看器，可以在浏览器中使用，也有适用于 Windows 和 Linux 的桌面应用。它的核心功能是拼贴视图：屏幕上同时显示多张图片，每张图片都保留自己的缩放、平移和旋转，也可以让它们全部同步。它可以打开单张图片或整个文件夹。",
+  "intro.item1": "以拼贴方式查看多张图片，提供八种内置布局（从 1x2 到 4x4），也可以使用自定义布局，单元格可移动和调整大小。",
+  "intro.item2": "用方向键只切换某个单元格中的图片，或让整个拼贴一起前进。",
+  "intro.item3": "按整页或只在某个单元格中自动播放，间隔时间可自选，并可开启随机顺序。",
+  "intro.item4": "在图库中按名称搜索、标记收藏，查看每张图片的格式、尺寸和 EXIF 元数据，照片含有 GPS 信息时会提示。",
+  "intro.item5": "向光标位置缩放、旋转、翻转并进入全屏。",
+  "intro.privacy": "不会上传任何内容。图片直接从你的设备打开，开启无痕模式后也不会保存会话和缩略图。",
+  "intro.desktop": "桌面应用使用 Tauri 构建，Windows 安装包仅 3.5 MB，并会自动更新。界面支持西班牙语、英语和中文，提供浅色和深色主题，键盘快捷键可自定义。"
 }
