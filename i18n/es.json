@@ -199,5 +199,6 @@
   "intro.item4": "Buscar por nombre en la galería, marcar favoritos y ver el formato, las dimensiones y los metadatos EXIF, con aviso si la foto lleva GPS.",
   "intro.item5": "Hacer zoom hacia el cursor, girar, voltear y pasar a pantalla completa.",
   "intro.privacy": "No sube nada a ningún sitio. Las imágenes se abren desde tu equipo, y con el modo incógnito tampoco se guardan la sesión ni las miniaturas.",
+  "intro.privacyPolicy": "Política de privacidad",
   "intro.desktop": "La app de escritorio está hecha con Tauri y su instalador de Windows ocupa 3,5 MB. Se actualiza sola. La interfaz está en español, inglés y chino, con tema claro u oscuro y atajos de teclado que puedes cambiar."
 }

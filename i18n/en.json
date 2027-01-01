@@ -199,5 +199,6 @@
   "intro.item4": "Search the gallery by name, mark favorites and see each image's format, dimensions and EXIF metadata, with a warning if the photo has GPS data.",
   "intro.item5": "Zoom towards the cursor, rotate, flip and go full screen.",
   "intro.privacy": "Nothing is uploaded anywhere. Images open from your device, and incognito mode doesn't save the session or the thumbnails either.",
+  "intro.privacyPolicy": "Privacy policy",
   "intro.desktop": "The desktop app is built with Tauri and its Windows installer takes 3.5 MB. It updates itself. The interface is in Spanish, English and Chinese, with a light or dark theme and keyboard shortcuts you can change."
 }
